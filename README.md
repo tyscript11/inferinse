@@ -1,31 +1,29 @@
 # inferinse
 
+  to-first-token and improve end-to-end latency. ⚡
+  ## what this repo does
 
-## what it does
+  - coordinates speculative decoding across a fast draft path and a stronger target model
+  - validates candidate tokens and streams accepted output to clients in real time
+  - provides an inference gateway foundation focused on throughput, low latency, and clean orchestration
 
-- prints `Hello, Inference Proxyyy!` to stdout (behavior parity)
-- uses renamed modules and reorganized folders
-- follows snake_case naming in source files and symbols
+  ## architecture at a glance
 
-## project layout
+  1. Draft generation: a smaller and faster model proposes candidate tokens.
+  2. Verification: a stronger model validates candidates in batched steps.
+  3. Proxy orchestration: gateway logic handles acceptance, rejection, and token repair flow.
+  4. Streaming response: validated tokens are emitted to clients as they are confirmed.
 
-```text
-src/
-  app/
-    compose_console_phrase.ts
-  platform/
-    stdout_writer.ts
-  startup/
-    run_console_emit.ts
-  tests/
-    compose_console_phrase.test.ts
-  main.ts
-```
+  ## scripts
 
-## scripts
+  - npm run build: compile TypeScript sources
+  - npm run start: build and run the gateway entrypoint
+  - npm run lint: run ESLint checks
+  - npm run format: apply Prettier formatting
+  - npm run test: run compiled test suite
 
-- `npm run build`: compile TypeScript
-- `npm run start`: compile and run
-- `npm run lint`: run ESLint
-- `npm run format`: run Prettier
-- `npm run test`: build then run Node tests
+  ## focus
+
+  - faster TTFT and smoother token streaming 🚀
+  - scalable middleware orchestration
+  - clean developer workflows for validation and iteration
