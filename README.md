@@ -1,6 +1,5 @@
-# inferense
+# inferinse
 
-TypeScript rewrite of `speculative-inference-proxy` with the same current runtime behavior and a fully different internal layout. ⚙️
 
 ## what it does
 
@@ -30,7 +29,3 @@ src/
 - `npm run lint`: run ESLint
 - `npm run format`: run Prettier
 - `npm run test`: build then run Node tests
-
-## notes
-
-This rewrite intentionally changes naming conventions, formatting, and folder organization while keeping the original runtime output intact. 🚀
