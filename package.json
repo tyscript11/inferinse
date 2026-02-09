@@ -1,0 +1,30 @@
+{
+  "name": "inferense",
+  "version": "0.1.0",
+  "description": "Reorganized inference proxy parity implementation",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "start": "npm run build && node dist/main.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "test": "npm run build && node --test \"dist/tests/**/*.test.js\""
+  },
+  "keywords": [
+    "inference",
+    "proxy",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.2.2",
+    "@typescript-eslint/eslint-plugin": "^8.54.0",
+    "@typescript-eslint/parser": "^8.54.0",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.8.1",
+    "typescript": "^5.9.3"
+  }
+}
